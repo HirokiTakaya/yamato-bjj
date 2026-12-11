@@ -1,9 +1,9 @@
 {
   "Meta": {
     "title": "Advantage and Yamato Brazilian Jiu-Jitsu · North Burnaby",
-    "description": "Beginner-friendly No-Gi Brazilian Jiu-Jitsu in North Burnaby, BC. First class free. Black-belt instruction in English with Japanese support. Mondays & Wednesdays 8:30 PM on Hastings St, Burnaby.",
+    "description": "Beginner-friendly Brazilian Jiu-Jitsu in North Burnaby, BC — No-Gi on Mondays, Gi on Wednesdays, 8:30 PM. First class free. Black-belt instruction in English with Japanese support.",
     "ogTitle": "Advantage and Yamato Brazilian Jiu-Jitsu · North Burnaby",
-    "ogDesc": "Beginner-friendly No-Gi Brazilian Jiu-Jitsu. Your first class is free. English with Japanese support."
+    "ogDesc": "Beginner-friendly Brazilian Jiu-Jitsu, Gi and No-Gi. Your first class is free. English with Japanese support."
   },
   "Nav": {
     "academy": "The Academy",
@@ -19,8 +19,8 @@
   "Hero": {
     "eyebrow": "Independent · North Burnaby",
     "l1": "Advantage & Yamato.",
-    "l2": "No-gi, taught the <em>right</em> way.",
-    "lead": "A beginner-friendly No-Gi Brazilian Jiu-Jitsu academy in North Burnaby. No experience, no gi, no pressure — just safe, friendly training led by a black belt. English with Japanese support.",
+    "l2": "Gi &amp; no-gi, taught the <em>right</em> way.",
+    "lead": "A beginner-friendly Brazilian Jiu-Jitsu academy in North Burnaby. No-Gi on Mondays, Gi on Wednesdays — no experience, no pressure, just safe, friendly training led by a black belt. English with Japanese support.",
     "cta1": "Book a free class",
     "cta2": "See class times",
     "scroll": "Scroll",
@@ -31,7 +31,7 @@
       "Jiu-Jitsu",
       "First Class Free",
       "Beginners Welcome",
-      "No-Gi Only",
+      "Gi & No-Gi",
       "Black-Belt Led",
       "Self-Defense",
       "North Burnaby",
@@ -44,12 +44,12 @@
     "mark": "",
     "h1": "An independent academy,",
     "h2": "run by the person who teaches it.",
-    "p1": "<em>Yamato</em> is the ancient name for Japan — and the spirit this academy is built on. This isn't a franchise, but a friendly, focused No-Gi Brazilian Jiu-Jitsu class with regular members already on the mat, led by the instructor who trains right alongside you.",
+    "p1": "<em>Yamato</em> is the ancient name for Japan — and the spirit this academy is built on. This isn't a franchise, but friendly, focused Brazilian Jiu-Jitsu classes — No-Gi on Mondays, Gi on Wednesdays — with regular members already on the mat, led by the instructor who trains right alongside you.",
     "p2": "Whether you want fitness, self-defense, or simply to try something new, you'll learn step-by-step in a safe, welcoming environment. <strong>Complete beginners aren't just allowed — they're who this is built for.</strong>",
     "s1": "Years on the mat",
     "s2": "Black-belt-led",
-    "s3": "Specialist class",
-    "s3v": "No-Gi",
+    "s3": "Both styles taught",
+    "s3v": "Gi+No-Gi",
     "s4": "First class, always",
     "s4v": "Free"
   },
@@ -67,10 +67,10 @@
         "d": "The foundational movements that make every technique actually work."
       },
       {
-        "t": "Simple No-Gi Technique",
+        "t": "Gi & No-Gi Technique",
         "jp": "",
         "mark": "",
-        "d": "Clear, beginner-friendly techniques you can use from your very first day."
+        "d": "Clear, beginner-friendly techniques for both styles, usable from your very first day."
       },
       {
         "t": "Safe Partner Drills",
@@ -109,7 +109,7 @@
       "Interested in self-defense",
       "Looking for a new way to stay fit",
       "Want a friendly martial arts community",
-      "Curious about No-Gi grappling"
+      "Curious about Gi or No-Gi grappling"
     ]
   },
   "Philosophy": {
@@ -129,15 +129,16 @@
     "mon": "Monday",
     "wed": "Wednesday",
     "time": "8:30 – 9:30 PM",
-    "name": "No-Gi · Beginner-Friendly",
     "next": "Next",
     "cd": "Next class in",
     "cdLive": "Right now",
     "cdLiveV": "Class in session",
     "reserve": "Reserve your spot",
     "moreL": "More times coming soon",
-    "moreT": "Additional No-Gi classes are being scheduled. Follow on Instagram for updates.",
-    "note": "Bring comfortable athletic clothes (rashguard, tee, shorts, or leggings). No gi required."
+    "moreT": "More Gi and No-Gi class times are being scheduled. Follow on Instagram for updates.",
+    "note": "Monday (No-Gi): a rashguard or t-shirt with shorts or leggings. Wednesday (Gi): bring a gi. Water and a towel for both.",
+    "monName": "No-Gi",
+    "wedName": "Gi"
   },
   "FirstDay": {
     "no": "05",
@@ -151,7 +152,7 @@
         "n": "1",
         "time": "10 min before",
         "t": "Just walk in",
-        "d": "No paperwork, no sales pitch. Come in athletic clothes, find Hiroki, and say hi. That's the whole check-in."
+        "d": "No paperwork, no sales pitch. Come in athletic clothes — or your gi on Wednesdays — find Hiroki, and say hi. That's the whole check-in."
       },
       {
         "n": "2",
@@ -202,9 +203,22 @@
         "items": [
           "Your first class, on us",
           "No experience needed",
-          "No gi required — just athletic wear"
+          "Try either class — Gi or No-Gi"
         ],
         "cta": "Book free trial"
+      },
+      {
+        "n": "Once a Week",
+        "p": "$90",
+        "u": "/ mo",
+        "tag": "",
+        "feat": false,
+        "items": [
+          "One class a week",
+          "Pick Monday No-Gi or Wednesday Gi",
+          "Same flat rate for everyone"
+        ],
+        "cta": "Start weekly"
       },
       {
         "n": "Monthly Membership",
@@ -213,7 +227,7 @@
         "tag": "Best value",
         "feat": true,
         "items": [
-          "Regular No-Gi classes",
+          "All regular classes — Gi & No-Gi",
           "Train with the regular members",
           "Student rate: $100 / month",
           "Recommended for steady progress"
@@ -263,7 +277,7 @@
       },
       {
         "q": "Do I need a gi or any gear?",
-        "a": "No. This is a No-Gi class — just wear a rashguard or t-shirt and shorts or leggings. Bring water and a towel."
+        "a": "On Mondays, no — it's a No-Gi class, so a rashguard or t-shirt with shorts or leggings is all you need. Wednesdays are Gi classes, so you'll need a gi; if you don't have one yet, message us before you come and we'll let you know your options. Bring water and a towel either way."
       },
       {
         "q": "I'm not young anymore. Am I too old?",
@@ -289,8 +303,8 @@
     "badgeP": "Our mats are inside a full fitness facility on Hastings St, with change rooms, showers and parking. You train jiu-jitsu in a proper gym, not a back room.",
     "mapTag": "5680 Hastings St · Burnaby",
     "hoursK": "Class Times",
-    "hoursV": "Mon & Wed · 8:30–9:30 PM",
-    "hoursS": "More times being added",
+    "hoursV": "Mon · No-Gi / Wed · Gi",
+    "hoursS": "8:30–9:30 PM · more times being added",
     "locK": "Location",
     "locV": "5680 Hastings St",
     "locS": "Burnaby, BC V5B 1R4",
@@ -298,6 +312,7 @@
     "bringH": "What to bring",
     "bring": [
       "Comfortable athletic wear",
+      "A gi for Wednesday classes",
       "Water",
       "A towel",
       "A positive attitude"
@@ -309,11 +324,11 @@
     "sub": "Send this and we'll reply with everything you need for your first class.",
     "name": "Your name",
     "dayL": "Which class?",
-    "mon": "Monday",
-    "wed": "Wednesday",
+    "mon": "Mon · No-Gi",
+    "wed": "Wed · Gi",
     "either": "Either",
-    "monV": "Monday 8:30 PM",
-    "wedV": "Wednesday 8:30 PM",
+    "monV": "Monday 8:30 PM (No-Gi)",
+    "wedV": "Wednesday 8:30 PM (Gi)",
     "eitherV": "Either day",
     "expL": "Your experience",
     "e1": "Total beginner",
@@ -346,7 +361,7 @@
   },
   "Footer": {
     "word": "YAMATO",
-    "tagline": "A beginner-friendly No-Gi Brazilian Jiu-Jitsu academy in North Burnaby, BC. English with Japanese support.",
+    "tagline": "A beginner-friendly Brazilian Jiu-Jitsu academy in North Burnaby, BC — Gi and No-Gi. English with Japanese support.",
     "colTrain": "Train",
     "colAcademy": "Academy",
     "rights": "Taught by Hiroki Takaya.",

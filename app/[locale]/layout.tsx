@@ -45,7 +45,7 @@ export default async function LocaleLayout({
     "@type": "SportsActivityLocation",
     name: site.name,
     description:
-      "Beginner-friendly No-Gi Brazilian Jiu-Jitsu academy in North Burnaby, BC. Taught in English with Japanese support.",
+      "Beginner-friendly Brazilian Jiu-Jitsu academy in North Burnaby, BC — No-Gi on Mondays, Gi on Wednesdays. Taught in English with Japanese support.",
     sport: "Brazilian Jiu-Jitsu",
     url: `${site.url}/${locale}`,
     address: {
@@ -62,7 +62,8 @@ export default async function LocaleLayout({
     ],
     sameAs: [site.instagram],
     makesOffer: [
-      { "@type": "Offer", name: "Monthly Membership", price: "125", priceCurrency: "CAD" },
+      { "@type": "Offer", name: "Once-a-Week Membership", price: "90", priceCurrency: "CAD" },
+      { "@type": "Offer", name: "Monthly Membership (unlimited)", price: "125", priceCurrency: "CAD" },
       { "@type": "Offer", name: "Drop-In", price: "40", priceCurrency: "CAD" },
       { "@type": "Offer", name: "Private Lesson (member)", price: "120", priceCurrency: "CAD" },
       { "@type": "Offer", name: "Private Lesson (non-member)", price: "150", priceCurrency: "CAD" },

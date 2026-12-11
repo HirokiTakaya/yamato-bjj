@@ -222,7 +222,9 @@
   .sched-feat .fname{color:var(--bone-dim);font-size:1.02rem;margin-bottom:1.2em}
   .cr-name{color:var(--bone-dim);font-size:1.02rem;margin:0 0 1.2em}
   .class-rows{display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:16px}
-  .class-row{position:relative;background:var(--bg);display:flex;align-items:center;gap:14px;padding:16px 20px;transition:background .35s}
+  .class-row{position:relative;background:var(--bg);display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:16px 20px;transition:background .35s}
+  .class-row .cr-style{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--bone-dim);border:1px solid var(--line);padding:.35em .7em;white-space:nowrap}
+  .class-row.is-next .cr-style,.class-row.is-live .cr-style{border-color:var(--shu);color:var(--shu)}
   .class-row .cr-day{font-family:"Noto Serif Display","Noto Serif JP",serif;font-size:1.55rem;color:var(--bone);line-height:1}
   .class-row .cr-time{color:var(--indigo-bright);font-weight:600;letter-spacing:.02em;margin-left:auto}
   .class-row .cr-next{display:none;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:#fff;background:var(--shu);padding:.4em .65em;font-weight:700}
@@ -241,7 +243,7 @@
   .sched-side .mt{color:var(--muted);font-size:.9rem}
   .sched-note{margin-top:22px;font-size:.85rem;color:var(--muted)}
 
-  .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;perspective:1200px}
+  .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;perspective:1200px}
   .price{position:relative;border:1px solid var(--line);background:var(--bg);padding:42px 34px;box-shadow:0 14px 34px -22px rgba(27,26,30,.25);transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
   .price:hover{box-shadow:0 22px 44px -22px rgba(27,26,30,.3)}
   .price.feat{border:1px solid var(--shu)}
@@ -381,6 +383,7 @@
   .rakkan .rk-seal{width:26px;height:26px;background:var(--shu);color:#fff;font-family:"Noto Serif JP",serif;font-weight:800;font-size:.8rem;display:flex;align-items:center;justify-content:center;border-radius:5px}
 
   @media(max-width:1150px){
+    .price-grid{grid-template-columns:repeat(2,1fr)}
     .nav-links{gap:20px}
     .nav-links a:nth-child(1),.nav-links a:nth-child(4){display:none}
     .brand-name{font-size:.98rem}
@@ -393,12 +396,13 @@
     .prog-grid,.who-grid{grid-template-columns:1fr 1fr}
     .steps{grid-template-columns:1fr 1fr}
     .faq{grid-template-columns:1fr;gap:0}
-    .price-grid{grid-template-columns:1fr}.foot-grid{grid-template-columns:1fr 1fr;gap:32px}
+    .price-grid{grid-template-columns:repeat(2,1fr)}.foot-grid{grid-template-columns:1fr 1fr;gap:32px}
     .scroll-cue{display:none}
     .ghostno{right:16px;top:76px;font-size:clamp(3.4rem,14vw,5.6rem)}
   }
   /* 狭い画面: ブランド名を2行に折り返して全文見せる */
   @media(max-width:640px){
+    .price-grid{grid-template-columns:1fr}
     .brand{gap:10px}
     .brand-name{white-space:normal;overflow:visible;text-overflow:clip;font-size:.88rem;line-height:1.15;letter-spacing:0}
     .brand-mark{width:34px;height:34px}

@@ -21,16 +21,17 @@ export default function Schedule() {
             <div className="class-rows">
               <div className="class-row" data-day="1">
                 <span className="cr-day">{t("mon")}</span>
+                <span className="cr-style">{t("monName")}</span>
                 <span className="cr-time">{t("time")}</span>
                 <span className="cr-next">{t("next")}</span>
               </div>
               <div className="class-row" data-day="3">
                 <span className="cr-day">{t("wed")}</span>
+                <span className="cr-style">{t("wedName")}</span>
                 <span className="cr-time">{t("time")}</span>
                 <span className="cr-next">{t("next")}</span>
               </div>
             </div>
-            <div className="cr-name">{t("name")}</div>
             <Countdown />
             <div>
               <a href="#contact" className="btn btn-primary" data-mag>
